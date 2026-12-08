@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+import.log
+.DS_Store
+*.docx

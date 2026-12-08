@@ -1,0 +1,6 @@
+sku;nazwa;cena;stan;kategoria
+HUR-101;Poprawny produkt;10.00;5;Test
+;Brak SKU;10.00;5;Test
+HUR-103;Zła cena;abc;5;Test
+HUR-104;Ujemny stan;10.00;-3;Test
+HUR-105;Drugi poprawny;12,50;7;Test
