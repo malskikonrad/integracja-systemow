@@ -1,5 +1,7 @@
 # Integracja jednokierunkowa: CSV → PostgreSQL
 
+**Repozytorium:** https://github.com/malskikonrad/integracja-systemow
+
 Projekt na ocenę 3.0 z przedmiotu *Integracja systemów informatycznych*.
 
 ## Opis działania
